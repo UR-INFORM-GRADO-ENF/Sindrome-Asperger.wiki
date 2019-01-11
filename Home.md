@@ -1,1 +1,1 @@
-Welcome to the Sindrome-Asperger wiki!
+**Bienvenido**, nosotros somos _Gonzalo Acebes_, _Izaro Elguezabal_ y _Telmo Salmeron_. Nosotros hemos hecho un proyecto PowerPoint que habla sobre el Síndrome de Asperger y un Póster sobre la utilización de la arteterapia como método para tratar el Síndrome de Asperger.
